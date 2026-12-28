@@ -26,6 +26,10 @@ pip install --upgrade pip
 
 # Install Qiskit and the local Aer simulator
 pip install qiskit qiskit-aer
+
+!pip install stim~=1.14
+!pip install numpy~=1.0  # 1.0 instead of 2.0 for pymatching compatibility later
+!pip install scipy
 ```
 ### macOS (Terminal)
 
